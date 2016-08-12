@@ -1,6 +1,6 @@
 Welcome to the Baby-Dresses wiki!
 
-Paparazzi Kids is the best online store for kids clothing. They provide top range of baby dresses in Canada. One can buy top brands from our store. We have dresses for baby girls and boys in variety of colors and style.
+Paparazzi Kids is the best online store for kids clothing. They provide top range of [baby dresses canada](http://www.paparazzikids.ca). One can buy top brands from our store. We have dresses for baby girls and boys in variety of colors and style.
 
 From active wear to formal wear, party dresses to even sweaters, options are limitless over here. To complete the look, the same firms are offering wide collection of shoes, too. The best part is that some shoes are available in packages, with three sets in one. You can even procure some great discounts on chosen dresses.
 
